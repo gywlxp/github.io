@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-01 07:14:34",
-  "updated_iso": "2026-12-01T07:14:34+08:00",
+  "updated": "2026-12-01 18:27:29",
+  "updated_iso": "2026-12-01T18:27:29+08:00",
   "sources": [
     {
       "url": "https://github.catvod.com/https://raw.githubusercontent.com/tushen6/Tomorrow/master/lmw.json",
@@ -63,7 +63,7 @@
       "entries": 0
     }
   ],
-  "fetched_raw": 18896,
+  "fetched_raw": 18871,
   "probe_enabled": true,
   "mode": "baseline",
   "baseline": "playlist/all.m3u",
