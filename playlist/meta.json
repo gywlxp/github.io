@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-01 18:27:29",
-  "updated_iso": "2026-12-01T18:27:29+08:00",
+  "updated": "2026-12-02 15:46:31",
+  "updated_iso": "2026-12-02T15:46:31+08:00",
   "sources": [
     {
       "url": "https://github.catvod.com/https://raw.githubusercontent.com/tushen6/Tomorrow/master/lmw.json",
@@ -15,7 +15,7 @@
     {
       "url": "https://iptv-org.github.io/iptv/languages/zho.m3u",
       "ok": true,
-      "entries": 80
+      "entries": 82
     },
     {
       "url": "https://iptv-org.github.io/iptv/countries/tw.m3u",
@@ -30,27 +30,27 @@
     {
       "url": "https://raw.githubusercontent.com/fleung49/star/refs/heads/main/mit",
       "ok": true,
-      "entries": 2623
+      "entries": 2622
     },
     {
       "url": "https://ghproxy.net/raw.githubusercontent.com/kimwang1978/collect-tv-txt/main/others_output.txt",
       "ok": true,
-      "entries": 7673
+      "entries": 7214
     },
     {
       "url": "https://raw.githubusercontent.com/Supprise0901/TVBox_live/main/live.txt",
       "ok": true,
-      "entries": 111
+      "entries": 95
     },
     {
       "url": "https://ghproxy.net/raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.txt",
       "ok": true,
-      "entries": 27
+      "entries": 32
     },
     {
       "url": "https://ghproxy.net/raw.githubusercontent.com/iptv-org/iptv/master/streams/cn.m3u",
       "ok": true,
-      "entries": 39
+      "entries": 36
     },
     {
       "url": "https://live.zbds.top/tv/iptv4.m3u",
@@ -63,7 +63,7 @@
       "entries": 0
     }
   ],
-  "fetched_raw": 18871,
+  "fetched_raw": 18542,
   "probe_enabled": true,
   "mode": "baseline",
   "baseline": "playlist/all.m3u",
