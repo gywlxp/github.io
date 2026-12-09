@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-09 05:50:36",
-  "updated_iso": "2026-12-09T05:50:36+08:00",
+  "updated": "2026-12-09 14:29:59",
+  "updated_iso": "2026-12-09T14:29:59+08:00",
   "sources": [
     {
       "url": "https://github.catvod.com/https://raw.githubusercontent.com/tushen6/Tomorrow/master/lmw.json",
@@ -30,17 +30,17 @@
     {
       "url": "https://raw.githubusercontent.com/fleung49/star/refs/heads/main/mit",
       "ok": true,
-      "entries": 2591
+      "entries": 2600
     },
     {
       "url": "https://ghproxy.net/raw.githubusercontent.com/kimwang1978/collect-tv-txt/main/others_output.txt",
       "ok": true,
-      "entries": 7514
+      "entries": 7516
     },
     {
       "url": "https://raw.githubusercontent.com/Supprise0901/TVBox_live/main/live.txt",
       "ok": true,
-      "entries": 98
+      "entries": 112
     },
     {
       "url": "https://ghproxy.net/raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.txt",
@@ -63,7 +63,7 @@
       "entries": 0
     }
   ],
-  "fetched_raw": 19749,
+  "fetched_raw": 19744,
   "probe_enabled": true,
   "mode": "baseline",
   "baseline": "playlist/all.m3u",
@@ -76,9 +76,9 @@
     "香港卫视"
   ],
   "channel_count": 125,
-  "stream_count": 315,
+  "stream_count": 314,
   "group_stats": {
-    "🌊港·澳·台": 11,
+    "🌊港·澳·台": 10,
     "📺央视频道": 98,
     "💰央视付费频道": 5,
     "🎬电影频道": 74,
