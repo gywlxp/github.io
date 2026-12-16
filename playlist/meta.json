@@ -1,12 +1,7 @@
 {
-  "updated": "2026-12-16 19:54:30",
-  "updated_iso": "2026-12-16T19:54:30+08:00",
+  "updated": "2026-12-17 03:50:30",
+  "updated_iso": "2026-12-17T03:50:30+08:00",
   "sources": [
-    {
-      "url": "https://github.catvod.com/https://raw.githubusercontent.com/tushen6/Tomorrow/master/lmw.json",
-      "ok": true,
-      "entries": 0
-    },
     {
       "url": "https://iptv-org.github.io/iptv/countries/cn.m3u",
       "ok": true,
@@ -40,12 +35,12 @@
     {
       "url": "https://raw.githubusercontent.com/Supprise0901/TVBox_live/main/live.txt",
       "ok": true,
-      "entries": 63
+      "entries": 108
     },
     {
       "url": "https://ghproxy.net/raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.txt",
       "ok": true,
-      "entries": 24
+      "entries": 20
     },
     {
       "url": "https://ghproxy.net/raw.githubusercontent.com/iptv-org/iptv/master/streams/cn.m3u",
@@ -63,7 +58,7 @@
       "entries": 0
     }
   ],
-  "fetched_raw": 18705,
+  "fetched_raw": 18589,
   "probe_enabled": true,
   "mode": "baseline",
   "baseline": "playlist/all.m3u",
