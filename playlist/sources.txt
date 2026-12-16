@@ -4,8 +4,6 @@
 # 以 # 开头的行是注释，不会被抓取。
 # 想扩充频道，往下面追加你找到的公开源地址即可。
 # ---------------------------------------------------------------
-# 电影多仓订阅
-https://github.catvod.com/https://raw.githubusercontent.com/tushen6/Tomorrow/master/lmw.json
 # 国内常用公开IPTV源
 https://iptv-org.github.io/iptv/countries/cn.m3u
 https://iptv-org.github.io/iptv/languages/zho.m3u
