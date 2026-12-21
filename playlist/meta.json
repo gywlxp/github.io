@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-20 23:37:40",
-  "updated_iso": "2026-12-20T23:37:40+08:00",
+  "updated": "2026-12-21 08:57:01",
+  "updated_iso": "2026-12-21T08:57:01+08:00",
   "sources": [
     {
       "url": "https://raw.githubusercontent.com/Supprise0901/TVBox_live/main/live.txt",
       "ok": true,
-      "entries": 397
+      "entries": 427
     },
     {
       "url": "https://ghproxy.net/raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.txt",
-      "ok": false,
-      "entries": 0
+      "ok": true,
+      "entries": 376
     },
     {
       "url": "https://iptv-org.github.io/iptv/countries/hk.m3u",
@@ -20,12 +20,12 @@
     {
       "url": "https://raw.githubusercontent.com/fleung49/star/refs/heads/main/mit",
       "ok": true,
-      "entries": 2646
+      "entries": 2521
     },
     {
       "url": "https://live.zbds.top/tv/iptv4.m3u",
       "ok": true,
-      "entries": 296
+      "entries": 0
     },
     {
       "url": "https://raw.githubusercontent.com/Supprise0901/TVBox_live/main/live.txt",
@@ -35,7 +35,7 @@
     {
       "url": "https://ghproxy.net/raw.githubusercontent.com/iptv-org/iptv/master/streams/cn.m3u",
       "ok": true,
-      "entries": 447
+      "entries": 439
     },
     {
       "url": "https://live.zbds.top/tv/iptv6.m3u",
@@ -44,26 +44,26 @@
     },
     {
       "url": "https://ghproxy.net/raw.githubusercontent.com/kimwang1978/collect-tv-txt/main/others_output.txt",
-      "ok": false,
-      "entries": 0
+      "ok": true,
+      "entries": 5821
     },
     {
       "url": "https://iptv-org.github.io/iptv/countries/cn.m3u",
       "ok": true,
-      "entries": 15
+      "entries": 6
     },
     {
       "url": "https://iptv-org.github.io/iptv/languages/zho.m3u",
       "ok": true,
-      "entries": 66
+      "entries": 52
     },
     {
       "url": "https://iptv-org.github.io/iptv/countries/tw.m3u",
       "ok": true,
-      "entries": 6
+      "entries": 4
     }
   ],
-  "fetched_raw": 6288,
+  "fetched_raw": 18821,
   "probe_enabled": true,
   "mode": "baseline",
   "baseline": "playlist/all.m3u",
