@@ -1,31 +1,36 @@
 {
-  "updated": "2026-12-21 08:57:01",
-  "updated_iso": "2026-12-21T08:57:01+08:00",
+  "updated": "2026-12-21 20:46:06",
+  "updated_iso": "2026-12-21T20:46:06+08:00",
   "sources": [
+    {
+      "url": "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.txt",
+      "ok": true,
+      "entries": 1172
+    },
     {
       "url": "https://raw.githubusercontent.com/Supprise0901/TVBox_live/main/live.txt",
       "ok": true,
-      "entries": 427
+      "entries": 291
     },
     {
       "url": "https://ghproxy.net/raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.txt",
-      "ok": true,
-      "entries": 376
+      "ok": false,
+      "entries": 0
     },
     {
       "url": "https://iptv-org.github.io/iptv/countries/hk.m3u",
       "ok": true,
-      "entries": 18
+      "entries": 17
     },
     {
       "url": "https://raw.githubusercontent.com/fleung49/star/refs/heads/main/mit",
       "ok": true,
-      "entries": 2521
+      "entries": 2403
     },
     {
       "url": "https://live.zbds.top/tv/iptv4.m3u",
       "ok": true,
-      "entries": 0
+      "entries": 144
     },
     {
       "url": "https://raw.githubusercontent.com/Supprise0901/TVBox_live/main/live.txt",
@@ -34,8 +39,8 @@
     },
     {
       "url": "https://ghproxy.net/raw.githubusercontent.com/iptv-org/iptv/master/streams/cn.m3u",
-      "ok": true,
-      "entries": 439
+      "ok": false,
+      "entries": 0
     },
     {
       "url": "https://live.zbds.top/tv/iptv6.m3u",
@@ -44,26 +49,26 @@
     },
     {
       "url": "https://ghproxy.net/raw.githubusercontent.com/kimwang1978/collect-tv-txt/main/others_output.txt",
-      "ok": true,
-      "entries": 5821
+      "ok": false,
+      "entries": 0
     },
     {
       "url": "https://iptv-org.github.io/iptv/countries/cn.m3u",
       "ok": true,
-      "entries": 6
+      "entries": 125
     },
     {
       "url": "https://iptv-org.github.io/iptv/languages/zho.m3u",
       "ok": true,
-      "entries": 52
+      "entries": 70
     },
     {
       "url": "https://iptv-org.github.io/iptv/countries/tw.m3u",
       "ok": true,
-      "entries": 4
+      "entries": 6
     }
   ],
-  "fetched_raw": 18821,
+  "fetched_raw": 7242,
   "probe_enabled": true,
   "mode": "baseline",
   "baseline": "playlist/all.m3u",
@@ -71,6 +76,7 @@
   "stale_channels": [
     "凤凰美洲",
     "凤凰美洲",
+    "电影_女神系列",
     "香港卫视",
     "香港卫视",
     "香港卫视",
