@@ -5,6 +5,7 @@
 # 想扩充频道，往下面追加你找到的公开源地址即可。
 # ---------------------------------------------------------------
 # 国内常用公开IPTV源
+https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.txt
 https://raw.githubusercontent.com/Supprise0901/TVBox_live/main/live.txt
 https://ghproxy.net/raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.txt
 https://iptv-org.github.io/iptv/countries/hk.m3u
