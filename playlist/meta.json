@@ -1,31 +1,41 @@
 {
-  "updated": "2026-12-22 03:44:35",
-  "updated_iso": "2026-12-22T03:44:35+08:00",
+  "updated": "2026-12-22 10:30:09",
+  "updated_iso": "2026-12-22T10:30:09+08:00",
   "sources": [
+    {
+      "url": "https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u",
+      "ok": true,
+      "entries": 1121
+    },
+    {
+      "url": "https://ghproxy.net/raw.githubusercontent.com/kimwang1978/collect-tv-txt/main/others_output.txt",
+      "ok": true,
+      "entries": 7179
+    },
     {
       "url": "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.txt",
       "ok": true,
-      "entries": 1172
+      "entries": 135
     },
     {
       "url": "https://raw.githubusercontent.com/Supprise0901/TVBox_live/main/live.txt",
       "ok": true,
-      "entries": 291
+      "entries": 103
     },
     {
       "url": "https://ghproxy.net/raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.txt",
       "ok": true,
-      "entries": 160
+      "entries": 1
     },
     {
       "url": "https://iptv-org.github.io/iptv/countries/hk.m3u",
       "ok": true,
-      "entries": 17
+      "entries": 14
     },
     {
       "url": "https://raw.githubusercontent.com/fleung49/star/refs/heads/main/mit",
       "ok": true,
-      "entries": 2395
+      "entries": 269
     },
     {
       "url": "https://live.zbds.top/tv/iptv4.m3u",
@@ -40,7 +50,7 @@
     {
       "url": "https://ghproxy.net/raw.githubusercontent.com/iptv-org/iptv/master/streams/cn.m3u",
       "ok": true,
-      "entries": 424
+      "entries": 49
     },
     {
       "url": "https://live.zbds.top/tv/iptv6.m3u",
@@ -50,12 +60,12 @@
     {
       "url": "https://ghproxy.net/raw.githubusercontent.com/kimwang1978/collect-tv-txt/main/others_output.txt",
       "ok": true,
-      "entries": 4285
+      "entries": 0
     },
     {
       "url": "https://iptv-org.github.io/iptv/countries/cn.m3u",
       "ok": true,
-      "entries": 8
+      "entries": 12
     },
     {
       "url": "https://iptv-org.github.io/iptv/languages/zho.m3u",
@@ -68,20 +78,19 @@
       "entries": 4
     }
   ],
-  "fetched_raw": 19338,
+  "fetched_raw": 31625,
   "probe_enabled": true,
   "mode": "baseline",
   "baseline": "playlist/all.m3u",
   "unmatched": [],
   "stale_channels": [
-    "凤凰美洲",
-    "凤凰美洲",
-    "电影_女神系列",
     "香港卫视",
     "香港卫视",
     "香港卫视",
     "香港卫视",
-    "香港卫视"
+    "香港卫视",
+    "黑龙江卫视",
+    "黑龙江卫视"
   ],
   "channel_count": 125,
   "stream_count": 314,
