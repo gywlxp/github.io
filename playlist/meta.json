@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-22 11:04:35",
-  "updated_iso": "2026-12-22T11:04:35+08:00",
+  "updated": "2026-12-23 01:28:50",
+  "updated_iso": "2026-12-23T01:28:50+08:00",
   "sources": [
     {
       "url": "https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u",
@@ -10,22 +10,22 @@
     {
       "url": "https://ghproxy.net/raw.githubusercontent.com/kimwang1978/collect-tv-txt/main/others_output.txt",
       "ok": true,
-      "entries": 7179
+      "entries": 7729
     },
     {
       "url": "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.txt",
       "ok": true,
-      "entries": 135
+      "entries": 139
     },
     {
       "url": "https://raw.githubusercontent.com/Supprise0901/TVBox_live/main/live.txt",
       "ok": true,
-      "entries": 103
+      "entries": 95
     },
     {
       "url": "https://ghproxy.net/raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.txt",
       "ok": true,
-      "entries": 1
+      "entries": 2
     },
     {
       "url": "https://iptv-org.github.io/iptv/countries/hk.m3u",
@@ -35,7 +35,7 @@
     {
       "url": "https://raw.githubusercontent.com/fleung49/star/refs/heads/main/mit",
       "ok": true,
-      "entries": 269
+      "entries": 271
     },
     {
       "url": "https://live.zbds.top/tv/iptv4.m3u",
@@ -50,7 +50,7 @@
     {
       "url": "https://ghproxy.net/raw.githubusercontent.com/iptv-org/iptv/master/streams/cn.m3u",
       "ok": true,
-      "entries": 49
+      "entries": 54
     },
     {
       "url": "https://live.zbds.top/tv/iptv6.m3u",
@@ -70,7 +70,7 @@
     {
       "url": "https://iptv-org.github.io/iptv/languages/zho.m3u",
       "ok": true,
-      "entries": 51
+      "entries": 53
     },
     {
       "url": "https://iptv-org.github.io/iptv/countries/tw.m3u",
@@ -78,12 +78,14 @@
       "entries": 4
     }
   ],
-  "fetched_raw": 31625,
+  "fetched_raw": 32748,
   "probe_enabled": true,
   "mode": "baseline",
   "baseline": "playlist/all.m3u",
   "unmatched": [],
   "stale_channels": [
+    "凤凰美洲",
+    "凤凰美洲",
     "香港卫视",
     "香港卫视",
     "香港卫视",
