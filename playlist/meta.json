@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-23 09:58:42",
-  "updated_iso": "2026-12-23T09:58:42+08:00",
+  "updated": "2026-12-24 01:08:31",
+  "updated_iso": "2026-12-24T01:08:31+08:00",
   "sources": [
     {
       "url": "https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u",
@@ -10,22 +10,22 @@
     {
       "url": "https://ghproxy.net/raw.githubusercontent.com/kimwang1978/collect-tv-txt/main/others_output.txt",
       "ok": true,
-      "entries": 7729
+      "entries": 7457
     },
     {
       "url": "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.txt",
       "ok": true,
-      "entries": 139
+      "entries": 131
     },
     {
       "url": "https://raw.githubusercontent.com/Supprise0901/TVBox_live/main/live.txt",
       "ok": true,
-      "entries": 110
+      "entries": 94
     },
     {
       "url": "https://ghproxy.net/raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.txt",
       "ok": true,
-      "entries": 4
+      "entries": 3
     },
     {
       "url": "https://iptv-org.github.io/iptv/countries/hk.m3u",
@@ -35,7 +35,7 @@
     {
       "url": "https://raw.githubusercontent.com/fleung49/star/refs/heads/main/mit",
       "ok": true,
-      "entries": 254
+      "entries": 270
     },
     {
       "url": "https://live.zbds.top/tv/iptv4.m3u",
@@ -50,7 +50,7 @@
     {
       "url": "https://ghproxy.net/raw.githubusercontent.com/iptv-org/iptv/master/streams/cn.m3u",
       "ok": true,
-      "entries": 53
+      "entries": 54
     },
     {
       "url": "https://live.zbds.top/tv/iptv6.m3u",
@@ -70,7 +70,7 @@
     {
       "url": "https://iptv-org.github.io/iptv/languages/zho.m3u",
       "ok": true,
-      "entries": 54
+      "entries": 52
     },
     {
       "url": "https://iptv-org.github.io/iptv/countries/tw.m3u",
@@ -78,19 +78,19 @@
       "entries": 4
     }
   ],
-  "fetched_raw": 32852,
+  "fetched_raw": 32121,
   "probe_enabled": true,
   "mode": "baseline",
   "baseline": "playlist/all.m3u",
   "unmatched": [],
   "stale_channels": [
+    "凤凰美洲",
+    "凤凰美洲",
     "香港卫视",
     "香港卫视",
     "香港卫视",
     "香港卫视",
     "香港卫视",
-    "黑龙江卫视",
-    "黑龙江卫视",
     "吉林卫视"
   ],
   "channel_count": 125,
