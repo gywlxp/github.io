@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-24 10:17:07",
-  "updated_iso": "2026-12-24T10:17:07+08:00",
+  "updated": "2026-12-25 01:07:58",
+  "updated_iso": "2026-12-25T01:07:58+08:00",
   "sources": [
     {
       "url": "https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u",
@@ -10,22 +10,22 @@
     {
       "url": "https://ghproxy.net/raw.githubusercontent.com/kimwang1978/collect-tv-txt/main/others_output.txt",
       "ok": true,
-      "entries": 7457
+      "entries": 7808
     },
     {
       "url": "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.txt",
       "ok": true,
-      "entries": 131
+      "entries": 139
     },
     {
       "url": "https://raw.githubusercontent.com/Supprise0901/TVBox_live/main/live.txt",
       "ok": true,
-      "entries": 115
+      "entries": 100
     },
     {
       "url": "https://ghproxy.net/raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.txt",
-      "ok": false,
-      "entries": 0
+      "ok": true,
+      "entries": 1
     },
     {
       "url": "https://iptv-org.github.io/iptv/countries/hk.m3u",
@@ -35,12 +35,12 @@
     {
       "url": "https://raw.githubusercontent.com/fleung49/star/refs/heads/main/mit",
       "ok": true,
-      "entries": 507
+      "entries": 266
     },
     {
       "url": "https://live.zbds.top/tv/iptv4.m3u",
       "ok": true,
-      "entries": 2
+      "entries": 0
     },
     {
       "url": "https://raw.githubusercontent.com/Supprise0901/TVBox_live/main/live.txt",
@@ -50,7 +50,7 @@
     {
       "url": "https://ghproxy.net/raw.githubusercontent.com/iptv-org/iptv/master/streams/cn.m3u",
       "ok": true,
-      "entries": 54
+      "entries": 52
     },
     {
       "url": "https://live.zbds.top/tv/iptv6.m3u",
@@ -65,7 +65,7 @@
     {
       "url": "https://iptv-org.github.io/iptv/countries/cn.m3u",
       "ok": true,
-      "entries": 10
+      "entries": 11
     },
     {
       "url": "https://iptv-org.github.io/iptv/languages/zho.m3u",
@@ -78,19 +78,19 @@
       "entries": 4
     }
   ],
-  "fetched_raw": 31588,
+  "fetched_raw": 32994,
   "probe_enabled": true,
   "mode": "baseline",
   "baseline": "playlist/all.m3u",
   "unmatched": [],
   "stale_channels": [
+    "凤凰美洲",
+    "凤凰美洲",
     "香港卫视",
     "香港卫视",
     "香港卫视",
     "香港卫视",
     "香港卫视",
-    "黑龙江卫视",
-    "黑龙江卫视",
     "吉林卫视"
   ],
   "channel_count": 125,
