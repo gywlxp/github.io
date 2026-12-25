@@ -1,97 +1,64 @@
 {
-  "updated": "2026-12-25 10:12:45",
-  "updated_iso": "2026-12-25T10:12:45+08:00",
+  "updated": "2026-12-25 19:33:40",
+  "updated_iso": "2026-12-25T19:33:40+08:00",
   "sources": [
     {
-      "url": "https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u",
+      "url": "https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u",
       "ok": true,
       "entries": 1121
     },
     {
-      "url": "https://ghproxy.net/raw.githubusercontent.com/kimwang1978/collect-tv-txt/main/others_output.txt",
+      "url": "https://ghproxy.net/raw.githubusercontent.com/iptv-org/iptv/master/streams/cn.m3u",
       "ok": true,
-      "entries": 7808
-    },
-    {
-      "url": "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.txt",
-      "ok": true,
-      "entries": 139
-    },
-    {
-      "url": "https://raw.githubusercontent.com/Supprise0901/TVBox_live/main/live.txt",
-      "ok": true,
-      "entries": 111
-    },
-    {
-      "url": "https://ghproxy.net/raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.txt",
-      "ok": true,
-      "entries": 1
+      "entries": 472
     },
     {
       "url": "https://iptv-org.github.io/iptv/countries/hk.m3u",
       "ok": true,
-      "entries": 19
+      "entries": 22
     },
     {
-      "url": "https://raw.githubusercontent.com/fleung49/star/refs/heads/main/mit",
-      "ok": false,
-      "entries": 0
+      "url": "https://ghproxy.net/raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.txt",
+      "ok": true,
+      "entries": 853
+    },
+    {
+      "url": "https://ghproxy.net/raw.githubusercontent.com/kimwang1978/collect-tv-txt/main/others_output.txt",
+      "ok": true,
+      "entries": 6251
+    },
+    {
+      "url": "https://ghproxy.net/raw.githubusercontent.com/Supprise0901/TVBox_live/main/live.txt",
+      "ok": true,
+      "entries": 100
+    },
+    {
+      "url": "https://ghproxy.net/raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.txt",
+      "ok": true,
+      "entries": 3
+    },
+    {
+      "url": "https://gh-proxy.com/raw.githubusercontent.com/fleung49/star/refs/heads/main/mit",
+      "ok": true,
+      "entries": 186
     },
     {
       "url": "https://live.zbds.top/tv/iptv4.m3u",
       "ok": true,
       "entries": 0
-    },
-    {
-      "url": "https://raw.githubusercontent.com/Supprise0901/TVBox_live/main/live.txt",
-      "ok": true,
-      "entries": 0
-    },
-    {
-      "url": "https://ghproxy.net/raw.githubusercontent.com/iptv-org/iptv/master/streams/cn.m3u",
-      "ok": true,
-      "entries": 59
-    },
-    {
-      "url": "https://live.zbds.top/tv/iptv6.m3u",
-      "ok": true,
-      "entries": 0
-    },
-    {
-      "url": "https://ghproxy.net/raw.githubusercontent.com/kimwang1978/collect-tv-txt/main/others_output.txt",
-      "ok": true,
-      "entries": 0
-    },
-    {
-      "url": "https://iptv-org.github.io/iptv/countries/cn.m3u",
-      "ok": true,
-      "entries": 10
-    },
-    {
-      "url": "https://iptv-org.github.io/iptv/languages/zho.m3u",
-      "ok": true,
-      "entries": 59
-    },
-    {
-      "url": "https://iptv-org.github.io/iptv/countries/tw.m3u",
-      "ok": true,
-      "entries": 4
     }
   ],
-  "fetched_raw": 29776,
+  "fetched_raw": 19243,
   "probe_enabled": true,
   "mode": "baseline",
   "baseline": "playlist/all.m3u",
   "unmatched": [],
   "stale_channels": [
-    "凤凰美洲",
-    "凤凰美洲",
     "香港卫视",
     "香港卫视",
     "香港卫视",
     "香港卫视",
-    "黑龙江卫视",
-    "黑龙江卫视",
+    "香港卫视",
     "吉林卫视"
   ],
   "channel_count": 125,
