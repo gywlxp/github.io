@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-27 09:14:26",
-  "updated_iso": "2026-12-27T09:14:26+08:00",
+  "updated": "2026-12-27 21:08:36",
+  "updated_iso": "2026-12-27T21:08:36+08:00",
   "sources": [
     {
       "url": "https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u",
@@ -25,22 +25,22 @@
     {
       "url": "https://ghproxy.net/raw.githubusercontent.com/kimwang1978/collect-tv-txt/main/others_output.txt",
       "ok": true,
-      "entries": 5023
+      "entries": 6680
     },
     {
       "url": "https://ghproxy.net/raw.githubusercontent.com/Supprise0901/TVBox_live/main/live.txt",
       "ok": true,
-      "entries": 122
+      "entries": 106
     },
     {
       "url": "https://ghproxy.net/raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.txt",
       "ok": true,
-      "entries": 10
+      "entries": 4
     },
     {
       "url": "https://gh-proxy.com/raw.githubusercontent.com/fleung49/star/refs/heads/main/mit",
       "ok": true,
-      "entries": 191
+      "entries": 200
     },
     {
       "url": "https://live.zbds.top/tv/iptv4.m3u",
@@ -48,26 +48,29 @@
       "entries": 0
     }
   ],
-  "fetched_raw": 16688,
+  "fetched_raw": 19511,
   "probe_enabled": true,
   "mode": "baseline",
   "baseline": "playlist/all.m3u",
   "unmatched": [],
   "stale_channels": [
+    "凤凰美洲",
+    "香港卫视",
     "香港卫视",
     "香港卫视",
     "香港卫视",
     "香港卫视",
     "黑龙江卫视",
-    "吉林卫视"
+    "东南卫视",
+    "河南卫视",
+    "深圳卫视"
   ],
-  "channel_count": 125,
-  "stream_count": 315,
+  "channel_count": 154,
+  "stream_count": 433,
   "group_stats": {
-    "🌊港·澳·台": 11,
-    "📺央视频道": 98,
-    "💰央视付费频道": 5,
-    "🎬电影频道": 74,
-    "📡卫视频道": 127
+    "香港凤凰": 12,
+    "央视卫视": 124,
+    "影视频道": 168,
+    "卫视频道": 129
   }
 }
