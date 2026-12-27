@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-27 21:08:36",
-  "updated_iso": "2026-12-27T21:08:36+08:00",
+  "updated": "2026-12-28 00:51:57",
+  "updated_iso": "2026-12-28T00:51:57+08:00",
   "sources": [
     {
       "url": "https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u",
@@ -48,13 +48,14 @@
       "entries": 0
     }
   ],
-  "fetched_raw": 19511,
+  "fetched_raw": 19530,
   "probe_enabled": true,
   "mode": "baseline",
   "baseline": "playlist/all.m3u",
   "unmatched": [],
   "stale_channels": [
     "凤凰美洲",
+    "CCTV-3综艺",
     "香港卫视",
     "香港卫视",
     "香港卫视",
