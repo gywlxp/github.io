@@ -3,7 +3,7 @@
   "updated_iso": "2026-12-28T09:57:37+08:00",
   "sources": [
     {
-      "url": "https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u",
+      "url": "https://ghproxy.net/raw.githubusercontent.com/kimwang1978/collect-tv-txt/main/others_output.txt",
       "ok": true,
       "entries": 1121
     },
@@ -23,7 +23,7 @@
       "entries": 853
     },
     {
-      "url": "https://ghproxy.net/raw.githubusercontent.com/kimwang1978/collect-tv-txt/main/others_output.txt",
+      "url": "https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u",
       "ok": true,
       "entries": 6680
     },
