@@ -1,6 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="凤凰中文" tvg-name="凤凰中文" tvg-logo="https://11.112114.xyz/logo/凤凰中文.png" group-title="香港凤凰",凤凰中文
-http://bobohome.ignorelist.com:20247/fengshows?id=2.m3u8
+http://r.jdshipin.com/cCCzW
 #EXTINF:-1 tvg-id="凤凰中文" tvg-name="凤凰中文" tvg-logo="https://11.112114.xyz/logo/凤凰中文.png" group-title="香港凤凰",凤凰中文
 http://r.jdshipin.com/cCCzW
 #EXTINF:-1 tvg-id="凤凰中文" tvg-name="凤凰中文" tvg-logo="https://11.112114.xyz/logo/凤凰中文.png" group-title="香港凤凰",凤凰中文
@@ -10,7 +10,7 @@ http://43.152.224.209/qctv.fengshows.cn/live/0701pcc72.flv
 #EXTINF:-1 tvg-id="凤凰中文" tvg-name="凤凰中文" tvg-logo="https://11.112114.xyz/logo/凤凰中文.png" group-title="香港凤凰",凤凰中文
 http://r.jdshipin.com/cCCzW
 #EXTINF:-1 tvg-id="凤凰资讯" tvg-name="凤凰资讯" tvg-logo="https://11.112114.xyz/logo/凤凰资讯.png" group-title="香港凤凰",凤凰资讯
-http://bobohome.ignorelist.com:20247/fengshows?id=1.m3u8
+http://r.jdshipin.com/0Rp07
 #EXTINF:-1 tvg-id="凤凰资讯" tvg-name="凤凰资讯" tvg-logo="https://11.112114.xyz/logo/凤凰资讯.png" group-title="香港凤凰",凤凰资讯
 http://r.jdshipin.com/0Rp07
 #EXTINF:-1 tvg-id="凤凰资讯" tvg-name="凤凰资讯" tvg-logo="https://11.112114.xyz/logo/凤凰资讯.png" group-title="香港凤凰",凤凰资讯
@@ -18,7 +18,7 @@ http://r.jdshipin.com/0Rp07
 #EXTINF:-1 tvg-id="凤凰资讯" tvg-name="凤凰资讯" tvg-logo="https://11.112114.xyz/logo/凤凰资讯.png" group-title="香港凤凰",凤凰资讯
 http://43.152.224.209/qctv.fengshows.cn/live/0701pin72.flv
 #EXTINF:-1 tvg-id="凤凰香港" tvg-name="凤凰香港" tvg-logo="https://11.112114.xyz/logo/凤凰香港.png" group-title="香港凤凰",凤凰香港
-http://bobohome.ignorelist.com:20247/fengshows?id=3.m3u8
+http://r.jdshipin.com/yDoTN
 #EXTINF:-1 tvg-id="凤凰美洲" tvg-name="凤凰美洲" tvg-logo="https://11.112114.xyz/logo/凤凰美洲.png" group-title="香港凤凰",凤凰美洲
 http://mag.trexlive.me:80/play/live.php?extension=ts&mac=00:1A:79:00:3D:60&stream=156408
 #EXTINF:-1 tvg-id="凤凰美洲" tvg-name="凤凰美洲" tvg-logo="https://11.112114.xyz/logo/凤凰美洲.png" group-title="香港凤凰",凤凰美洲
@@ -194,7 +194,7 @@ http://38.75.136.137:98/gslb/dsdqpub/cctv12hd.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="CCTV-12" tvg-name="CCTV-12" tvg-logo="https://11.112114.xyz/logo/CCTV-12.png" group-title="央视卫视",CCTV-12
 http://74.91.26.218:82/live/cctv12hd.m3u8
 #EXTINF:-1 tvg-id="CCTV-12" tvg-name="CCTV-12" tvg-logo="https://11.112114.xyz/logo/CCTV-12.png" group-title="央视卫视",CCTV-12
-http://204.12.221.218:8181/3m1080p/cctv12.m3u8
+http://107.150.60.122/live/cctv12hd.m3u8
 #EXTINF:-1 tvg-id="CCTV-12" tvg-name="CCTV-12" tvg-logo="https://11.112114.xyz/logo/CCTV-12.png" group-title="央视卫视",CCTV-12
 http://38.75.136.137:98/gslb/dsdqbv/cctv12hd.m3u8?auth=test20251009
 #EXTINF:-1 tvg-id="CCTV-13" tvg-name="CCTV-13" tvg-logo="https://11.112114.xyz/logo/CCTV-13.png" group-title="央视卫视",CCTV-13
@@ -410,7 +410,7 @@ http://123.112.181.227:4022/rtp/239.3.1.194:9020
 #EXTINF:-1 tvg-id="华数热播剧场" tvg-name="华数热播剧场" tvg-logo="https://11.112114.xyz/logo/华数热播剧场.png" group-title="影视频道",华数热播剧场
 http://106.120.39.118:4022/rtp/225.1.8.202:9020
 #EXTINF:-1 tvg-id="华数热播剧场" tvg-name="华数热播剧场" tvg-logo="https://11.112114.xyz/logo/华数热播剧场.png" group-title="影视频道",华数热播剧场
-http://1.203.174.137:8180/rtp/225.1.8.202:9020
+http://42.237.222.218:8899/rtp/225.1.4.190:1239
 #EXTINF:-1 tvg-id="华数热播剧场" tvg-name="华数热播剧场" tvg-logo="https://11.112114.xyz/logo/华数热播剧场.png" group-title="影视频道",华数热播剧场
 http://123.118.52.88:8686/rtp/239.3.1.194:9020
 #EXTINF:-1 tvg-id="华数热播剧场" tvg-name="华数热播剧场" tvg-logo="https://11.112114.xyz/logo/华数热播剧场.png" group-title="影视频道",华数热播剧场
