@@ -402,8 +402,6 @@ http://111.196.133.116:20000/rtp/239.3.1.195:9024
 #EXTINF:-1 tvg-id="华数经典电影" tvg-name="华数经典电影" tvg-logo="https://11.112114.xyz/logo/华数经典电影.png" group-title="影视频道",华数经典电影
 http://114.254.36.150:8888/rtp/239.3.1.195:9024
 #EXTINF:-1 tvg-id="华数热播剧场" tvg-name="华数热播剧场" tvg-logo="https://11.112114.xyz/logo/华数热播剧场.png" group-title="影视频道",华数热播剧场
-http://222.141.132.249:8888/rtp/225.1.4.190:1239
-#EXTINF:-1 tvg-id="华数热播剧场" tvg-name="华数热播剧场" tvg-logo="https://11.112114.xyz/logo/华数热播剧场.png" group-title="影视频道",华数热播剧场
 http://114.254.36.150:8888/rtp/239.3.1.194:9020
 #EXTINF:-1 tvg-id="华数热播剧场" tvg-name="华数热播剧场" tvg-logo="https://11.112114.xyz/logo/华数热播剧场.png" group-title="影视频道",华数热播剧场
 http://222.141.132.249:8888/rtp/225.1.4.190:1239
