@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-30 10:28:57",
-  "updated_iso": "2026-12-30T10:28:57+08:00",
+  "updated": "2026-12-30 11:38:08",
+  "updated_iso": "2026-12-30T11:38:08+08:00",
   "sources": [
     {
       "url": "https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u",
@@ -60,8 +60,10 @@
     "香港卫视",
     "香港卫视",
     "香港卫视",
+    "香港卫视",
     "黑龙江卫视",
     "东南卫视",
+    "河南卫视",
     "深圳卫视"
   ],
   "channel_count": 149,

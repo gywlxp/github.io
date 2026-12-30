@@ -362,7 +362,7 @@ http://114.254.36.150:8888/rtp/239.3.1.93:4120
 #EXTINF:-1 tvg-id="华数家庭影院" tvg-name="华数家庭影院" tvg-logo="https://11.112114.xyz/logo/华数家庭影院.png" group-title="影视频道",华数家庭影院
 http://111.196.133.116:20000/rtp/239.3.1.93:4120
 #EXTINF:-1 tvg-id="华数家庭影院" tvg-name="华数家庭影院" tvg-logo="https://11.112114.xyz/logo/华数家庭影院.png" group-title="影视频道",华数家庭影院
-http://1.203.174.137:8180/rtp/225.1.8.253:4120
+http://114.254.36.150:8888/rtp/239.3.1.93:4120
 #EXTINF:-1 tvg-id="华数家庭影院" tvg-name="华数家庭影院" tvg-logo="https://11.112114.xyz/logo/华数家庭影院.png" group-title="影视频道",华数家庭影院
 http://124.64.223.62:8686/rtp/239.3.1.93:4120
 #EXTINF:-1 tvg-id="华数家庭影院" tvg-name="华数家庭影院" tvg-logo="https://11.112114.xyz/logo/华数家庭影院.png" group-title="影视频道",华数家庭影院
@@ -392,7 +392,7 @@ http://114.254.36.150:8888/rtp/239.3.1.195:9024
 #EXTINF:-1 tvg-id="华数经典电影" tvg-name="华数经典电影" tvg-logo="https://11.112114.xyz/logo/华数经典电影.png" group-title="影视频道",华数经典电影
 http://114.254.95.167:4022/rtp/239.3.1.195:9024
 #EXTINF:-1 tvg-id="华数经典电影" tvg-name="华数经典电影" tvg-logo="https://11.112114.xyz/logo/华数经典电影.png" group-title="影视频道",华数经典电影
-http://1.203.174.137:8180/rtp/225.1.8.203:9024
+http://42.237.222.218:8899/rtp/225.1.4.175:1233
 #EXTINF:-1 tvg-id="华数经典电影" tvg-name="华数经典电影" tvg-logo="https://11.112114.xyz/logo/华数经典电影.png" group-title="影视频道",华数经典电影
 http://123.112.181.227:4022/rtp/239.3.1.195:9024
 #EXTINF:-1 tvg-id="华数经典电影" tvg-name="华数经典电影" tvg-logo="https://11.112114.xyz/logo/华数经典电影.png" group-title="影视频道",华数经典电影
@@ -422,7 +422,7 @@ http://114.254.95.167:4022/rtp/239.3.1.67:4120
 #EXTINF:-1 tvg-id="华数城市剧场" tvg-name="华数城市剧场" tvg-logo="https://11.112114.xyz/logo/华数城市剧场.png" group-title="影视频道",华数城市剧场
 http://114.254.36.150:8888/rtp/239.3.1.67:4120
 #EXTINF:-1 tvg-id="华数城市剧场" tvg-name="华数城市剧场" tvg-logo="https://11.112114.xyz/logo/华数城市剧场.png" group-title="影视频道",华数城市剧场
-http://1.203.174.137:8180/rtp/225.1.8.227:4120
+http://114.254.36.150:8888/rtp/239.3.1.67:4120
 #EXTINF:-1 tvg-id="华数城市剧场" tvg-name="华数城市剧场" tvg-logo="https://11.112114.xyz/logo/华数城市剧场.png" group-title="影视频道",华数城市剧场
 http://114.254.36.150:8888/rtp/239.3.1.67:4120
 #EXTINF:-1 tvg-id="华数城市剧场" tvg-name="华数城市剧场" tvg-logo="https://11.112114.xyz/logo/华数城市剧场.png" group-title="影视频道",华数城市剧场
