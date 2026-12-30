@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-30 11:38:08",
-  "updated_iso": "2026-12-30T11:38:08+08:00",
+  "updated": "2026-12-31 01:32:23",
+  "updated_iso": "2026-12-31T01:32:23+08:00",
   "sources": [
     {
       "url": "https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u",
@@ -10,12 +10,12 @@
     {
       "url": "https://ghproxy.net/raw.githubusercontent.com/iptv-org/iptv/master/streams/cn.m3u",
       "ok": true,
-      "entries": 473
+      "entries": 476
     },
     {
       "url": "https://iptv-org.github.io/iptv/countries/hk.m3u",
       "ok": true,
-      "entries": 22
+      "entries": 23
     },
     {
       "url": "https://ghproxy.net/raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.txt",
@@ -25,12 +25,12 @@
     {
       "url": "https://ghproxy.net/raw.githubusercontent.com/kimwang1978/collect-tv-txt/main/others_output.txt",
       "ok": true,
-      "entries": 5808
+      "entries": 6373
     },
     {
       "url": "https://ghproxy.net/raw.githubusercontent.com/Supprise0901/TVBox_live/main/live.txt",
       "ok": true,
-      "entries": 111
+      "entries": 104
     },
     {
       "url": "https://ghproxy.net/raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.txt",
@@ -40,7 +40,7 @@
     {
       "url": "https://gh-proxy.com/raw.githubusercontent.com/fleung49/star/refs/heads/main/mit",
       "ok": true,
-      "entries": 189
+      "entries": 191
     },
     {
       "url": "https://live.zbds.top/tv/iptv4.m3u",
@@ -48,29 +48,27 @@
       "entries": 0
     }
   ],
-  "fetched_raw": 18526,
+  "fetched_raw": 19190,
   "probe_enabled": true,
   "mode": "baseline",
   "baseline": "playlist/all.m3u",
   "unmatched": [],
   "stale_channels": [
-    "华数古装剧场",
+    "凤凰美洲",
     "电影_古装片",
     "香港卫视",
     "香港卫视",
     "香港卫视",
     "香港卫视",
     "香港卫视",
-    "黑龙江卫视",
     "东南卫视",
-    "河南卫视",
     "深圳卫视"
   ],
   "channel_count": 149,
-  "stream_count": 432,
+  "stream_count": 433,
   "group_stats": {
     "香港凤凰": 12,
-    "央视卫视": 124,
+    "央视卫视": 125,
     "影视频道": 167,
     "卫视频道": 129
   }
