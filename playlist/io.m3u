@@ -40,9 +40,9 @@ http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv1hd
 #EXTINF:-1 tvg-id="CCTV-1" tvg-name="CCTV-1" tvg-logo="https://11.112114.xyz/logo/CCTV-1.png" group-title="央视卫视",CCTV-1
 http://198.204.228.26/live/cctv1hd.m3u8
 #EXTINF:-1 tvg-id="CCTV-2" tvg-name="CCTV-2" tvg-logo="https://11.112114.xyz/logo/CCTV-2.png" group-title="央视卫视",CCTV-2
-http://8.138.7.223/tv/api.php?id=cctv2
-#EXTINF:-1 tvg-id="CCTV-2" tvg-name="CCTV-2" tvg-logo="https://11.112114.xyz/logo/CCTV-2.png" group-title="央视卫视",CCTV-2
 http://45.192.97.170:8880/play/265868.m3u8
+#EXTINF:-1 tvg-id="CCTV-2" tvg-name="CCTV-2" tvg-logo="https://11.112114.xyz/logo/CCTV-2.png" group-title="央视卫视",CCTV-2
+http://107.150.60.122/live/cctv2hd.m3u8
 #EXTINF:-1 tvg-id="CCTV-2" tvg-name="CCTV-2" tvg-logo="https://11.112114.xyz/logo/CCTV-2.png" group-title="央视卫视",CCTV-2
 http://8.138.7.223/tv/api.php?id=cctv2
 #EXTINF:-1 tvg-id="CCTV-2" tvg-name="CCTV-2" tvg-logo="https://11.112114.xyz/logo/CCTV-2.png" group-title="央视卫视",CCTV-2
@@ -52,7 +52,7 @@ http://198.204.228.26/live/cctv2hd.m3u8
 #EXTINF:-1 tvg-id="CCTV-2" tvg-name="CCTV-2" tvg-logo="https://11.112114.xyz/logo/CCTV-2.png" group-title="央视卫视",CCTV-2
 http://192.151.150.154/live/cctv2hd.m3u8
 #EXTINF:-1 tvg-id="CCTV-2" tvg-name="CCTV-2" tvg-logo="https://11.112114.xyz/logo/CCTV-2.png" group-title="央视卫视",CCTV-2
-http://107.150.60.122/live/cctv2hd.m3u8
+http://8.138.7.223/tv/api.php?id=cctv2
 #EXTINF:-1 tvg-id="CCTV-3" tvg-name="CCTV-3" tvg-logo="https://11.112114.xyz/logo/CCTV-3.png" group-title="央视卫视",CCTV-3
 http://38.75.136.137:98/gslb/dsdqbv/cctv3hd.m3u8?auth=test20251009
 #EXTINF:-1 tvg-id="CCTV-3" tvg-name="CCTV-3" tvg-logo="https://11.112114.xyz/logo/CCTV-3.png" group-title="央视卫视",CCTV-3
@@ -66,17 +66,11 @@ http://192.151.150.154/live/cctv3hd.m3u83
 #EXTINF:-1 tvg-id="CCTV-3" tvg-name="CCTV-3" tvg-logo="https://11.112114.xyz/logo/CCTV-3.png" group-title="央视卫视",CCTV-3
 http://107.150.60.122/live/cctv3hd.m3u8
 #EXTINF:-1 tvg-id="CCTV-4" tvg-name="CCTV-4" tvg-logo="https://11.112114.xyz/logo/CCTV-4.png" group-title="央视卫视",CCTV-4
+http://107.150.60.122/live/cctv4hd.m3u8
+#EXTINF:-1 tvg-id="CCTV-4" tvg-name="CCTV-4" tvg-logo="https://11.112114.xyz/logo/CCTV-4.png" group-title="央视卫视",CCTV-4
+http://207.56.13.146:81/cdnlive/cctv4.m3u8
+#EXTINF:-1 tvg-id="CCTV-4" tvg-name="CCTV-4" tvg-logo="https://11.112114.xyz/logo/CCTV-4.png" group-title="央视卫视",CCTV-4
 http://8.138.7.223/tv/cctvnews.php?id=cctv4
-#EXTINF:-1 tvg-id="CCTV-4" tvg-name="CCTV-4" tvg-logo="https://11.112114.xyz/logo/CCTV-4.png" group-title="央视卫视",CCTV-4
-http://207.56.13.146:81/cdnlive/cctv4.m3u8
-#EXTINF:-1 tvg-id="CCTV-4" tvg-name="CCTV-4" tvg-logo="https://11.112114.xyz/logo/CCTV-4.png" group-title="央视卫视",CCTV-4
-http://207.56.13.146:81/cdnlive/cctv4.m3u8
-#EXTINF:-1 tvg-id="CCTV-4" tvg-name="CCTV-4" tvg-logo="https://11.112114.xyz/logo/CCTV-4.png" group-title="央视卫视",CCTV-4
-http://173.208.212.130:8181/1080p/cctv4.m3u8
-#EXTINF:-1 tvg-id="CCTV-4" tvg-name="CCTV-4" tvg-logo="https://11.112114.xyz/logo/CCTV-4.png" group-title="央视卫视",CCTV-4
-http://74.91.26.218:82/live/cctv4hd.m3u8
-#EXTINF:-1 tvg-id="CCTV-4" tvg-name="CCTV-4" tvg-logo="https://11.112114.xyz/logo/CCTV-4.png" group-title="央视卫视",CCTV-4
-http://192.151.150.154/live/cctv4hd.m3u8
 #EXTINF:-1 tvg-id="CCTV-4K" tvg-name="CCTV-4K" tvg-logo="https://11.112114.xyz/logo/CCTV-4K.png" group-title="央视卫视",CCTV-4K
 http://38.75.136.137:98/gslb/dsdqpub/cctv4k.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="CCTV-5" tvg-name="CCTV-5" tvg-logo="https://11.112114.xyz/logo/CCTV-5.png" group-title="央视卫视",CCTV-5
