@@ -1,6 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="凤凰中文" tvg-name="凤凰中文" tvg-logo="https://11.112114.xyz/logo/凤凰中文.png" group-title="香港凤凰",凤凰中文
-http://bobohome.ignorelist.com:20247/fengshows?id=2.m3u8
+http://r.jdshipin.com/cCCzW
 #EXTINF:-1 tvg-id="凤凰中文" tvg-name="凤凰中文" tvg-logo="https://11.112114.xyz/logo/凤凰中文.png" group-title="香港凤凰",凤凰中文
 http://r.jdshipin.com/cCCzW
 #EXTINF:-1 tvg-id="凤凰中文" tvg-name="凤凰中文" tvg-logo="https://11.112114.xyz/logo/凤凰中文.png" group-title="香港凤凰",凤凰中文
@@ -10,7 +10,7 @@ http://43.152.224.209/qctv.fengshows.cn/live/0701pcc72.flv
 #EXTINF:-1 tvg-id="凤凰中文" tvg-name="凤凰中文" tvg-logo="https://11.112114.xyz/logo/凤凰中文.png" group-title="香港凤凰",凤凰中文
 http://r.jdshipin.com/cCCzW
 #EXTINF:-1 tvg-id="凤凰资讯" tvg-name="凤凰资讯" tvg-logo="https://11.112114.xyz/logo/凤凰资讯.png" group-title="香港凤凰",凤凰资讯
-http://bobohome.ignorelist.com:20247/fengshows?id=1.m3u8
+http://r.jdshipin.com/0Rp07
 #EXTINF:-1 tvg-id="凤凰资讯" tvg-name="凤凰资讯" tvg-logo="https://11.112114.xyz/logo/凤凰资讯.png" group-title="香港凤凰",凤凰资讯
 http://r.jdshipin.com/0Rp07
 #EXTINF:-1 tvg-id="凤凰资讯" tvg-name="凤凰资讯" tvg-logo="https://11.112114.xyz/logo/凤凰资讯.png" group-title="香港凤凰",凤凰资讯
@@ -180,7 +180,7 @@ http://192.151.150.154/live/cctv11hd.m3u8
 #EXTINF:-1 tvg-id="CCTV-11" tvg-name="CCTV-11" tvg-logo="https://11.112114.xyz/logo/CCTV-11.png" group-title="央视卫视",CCTV-11
 http://38.75.136.137:98/gslb/dsdqbv/cctv11hd.m3u8?auth=test20251009
 #EXTINF:-1 tvg-id="CCTV-11" tvg-name="CCTV-11" tvg-logo="https://11.112114.xyz/logo/CCTV-11.png" group-title="央视卫视",CCTV-11
-http://198.204.228.26/live/cctv11hd.m3u8
+http://38.75.136.137:98/gslb/dsdqbv/cctv11hd.m3u8?auth=test20251009
 #EXTINF:-1 tvg-id="CCTV-11" tvg-name="CCTV-11" tvg-logo="https://11.112114.xyz/logo/CCTV-11.png" group-title="央视卫视",CCTV-11
 http://38.75.136.137:98/gslb/dsdqbv/cctv11hd.m3u8?auth=test20251009
 #EXTINF:-1 tvg-id="CCTV-11" tvg-name="CCTV-11" tvg-logo="https://11.112114.xyz/logo/CCTV-11.png" group-title="央视卫视",CCTV-11
@@ -308,7 +308,7 @@ http://111.196.133.116:20000/rtp/239.3.1.199:9000
 #EXTINF:-1 tvg-id="华数少儿动画" tvg-name="华数少儿动画" tvg-logo="https://11.112114.xyz/logo/华数少儿动画.png" group-title="影视频道",华数少儿动画
 http://222.141.132.249:8888/rtp/225.1.4.189:1238
 #EXTINF:-1 tvg-id="华数少儿动画" tvg-name="华数少儿动画" tvg-logo="https://11.112114.xyz/logo/华数少儿动画.png" group-title="影视频道",华数少儿动画
-http://123.118.52.88:8686/rtp/239.3.1.199:9000
+http://222.141.132.249:8888/rtp/225.1.4.189:1238
 #EXTINF:-1 tvg-id="华数动画" tvg-name="华数动画" tvg-logo="https://11.112114.xyz/logo/华数动画.png" group-title="影视频道",华数动画
 http://114.254.95.167:4022/rtp/239.3.1.80:4120
 #EXTINF:-1 tvg-id="华数动画" tvg-name="华数动画" tvg-logo="https://11.112114.xyz/logo/华数动画.png" group-title="影视频道",华数动画
@@ -316,7 +316,7 @@ http://1.203.174.137:8180/rtp/225.1.8.240:4120
 #EXTINF:-1 tvg-id="华数动画" tvg-name="华数动画" tvg-logo="https://11.112114.xyz/logo/华数动画.png" group-title="影视频道",华数动画
 http://123.112.181.227:4022/rtp/239.3.1.80:4120
 #EXTINF:-1 tvg-id="华数动画" tvg-name="华数动画" tvg-logo="https://11.112114.xyz/logo/华数动画.png" group-title="影视频道",华数动画
-http://124.64.223.62:8686/rtp/239.3.1.80:4120
+http://114.254.95.167:4022/rtp/239.3.1.80:4120
 #EXTINF:-1 tvg-id="华数动画" tvg-name="华数动画" tvg-logo="https://11.112114.xyz/logo/华数动画.png" group-title="影视频道",华数动画
 http://114.254.95.167:4022/rtp/239.3.1.80:4120
 #EXTINF:-1 tvg-id="华数动画" tvg-name="华数动画" tvg-logo="https://11.112114.xyz/logo/华数动画.png" group-title="影视频道",华数动画
@@ -326,19 +326,19 @@ http://114.254.95.167:4022/rtp/239.3.1.80:4120
 #EXTINF:-1 tvg-id="华数动画" tvg-name="华数动画" tvg-logo="https://11.112114.xyz/logo/华数动画.png" group-title="影视频道",华数动画
 http://114.254.95.167:4022/rtp/239.3.1.80:4120
 #EXTINF:-1 tvg-id="华数喜剧影院" tvg-name="华数喜剧影院" tvg-logo="https://11.112114.xyz/logo/华数喜剧影院.png" group-title="影视频道",华数喜剧影院
-http://124.64.223.62:8686/rtp/239.3.1.91:4120
+http://114.254.95.167:4022/rtp/239.3.1.91:4120
 #EXTINF:-1 tvg-id="华数喜剧影院" tvg-name="华数喜剧影院" tvg-logo="https://11.112114.xyz/logo/华数喜剧影院.png" group-title="影视频道",华数喜剧影院
 http://114.254.95.167:4022/rtp/239.3.1.91:4120
 #EXTINF:-1 tvg-id="华数喜剧影院" tvg-name="华数喜剧影院" tvg-logo="https://11.112114.xyz/logo/华数喜剧影院.png" group-title="影视频道",华数喜剧影院
-http://124.64.223.62:8686/rtp/239.3.1.91:4120
+http://114.254.95.167:4022/rtp/239.3.1.91:4120
 #EXTINF:-1 tvg-id="华数喜剧影院" tvg-name="华数喜剧影院" tvg-logo="https://11.112114.xyz/logo/华数喜剧影院.png" group-title="影视频道",华数喜剧影院
 http://111.196.133.116:20000/rtp/239.3.1.91:4120
 #EXTINF:-1 tvg-id="华数喜剧影院" tvg-name="华数喜剧影院" tvg-logo="https://11.112114.xyz/logo/华数喜剧影院.png" group-title="影视频道",华数喜剧影院
-http://124.64.223.62:8686/rtp/239.3.1.91:4120
+http://114.254.95.167:4022/rtp/239.3.1.91:4120
 #EXTINF:-1 tvg-id="华数喜剧影院" tvg-name="华数喜剧影院" tvg-logo="https://11.112114.xyz/logo/华数喜剧影院.png" group-title="影视频道",华数喜剧影院
-http://123.118.52.88:8686/rtp/239.3.1.91:4120
+http://114.254.95.167:4022/rtp/239.3.1.91:4120
 #EXTINF:-1 tvg-id="华数喜剧影院" tvg-name="华数喜剧影院" tvg-logo="https://11.112114.xyz/logo/华数喜剧影院.png" group-title="影视频道",华数喜剧影院
-http://124.64.223.62:8686/rtp/239.3.1.91:4120
+http://114.254.95.167:4022/rtp/239.3.1.91:4120
 #EXTINF:-1 tvg-id="华数喜剧影院" tvg-name="华数喜剧影院" tvg-logo="https://11.112114.xyz/logo/华数喜剧影院.png" group-title="影视频道",华数喜剧影院
 http://1.203.174.137:8180/rtp/225.1.8.251:4120
 #EXTINF:-1 tvg-id="华数动作影院" tvg-name="华数动作影院" tvg-logo="https://11.112114.xyz/logo/华数动作影院.png" group-title="影视频道",华数动作影院
@@ -350,7 +350,7 @@ http://114.254.36.150:8888/rtp/239.3.1.92:4120
 #EXTINF:-1 tvg-id="华数动作影院" tvg-name="华数动作影院" tvg-logo="https://11.112114.xyz/logo/华数动作影院.png" group-title="影视频道",华数动作影院
 http://123.112.181.227:4022/rtp/239.3.1.92:4120
 #EXTINF:-1 tvg-id="华数动作影院" tvg-name="华数动作影院" tvg-logo="https://11.112114.xyz/logo/华数动作影院.png" group-title="影视频道",华数动作影院
-http://124.64.223.62:8686/rtp/239.3.1.92:4120
+http://114.254.95.167:4022/rtp/239.3.1.92:4120
 #EXTINF:-1 tvg-id="华数动作影院" tvg-name="华数动作影院" tvg-logo="https://11.112114.xyz/logo/华数动作影院.png" group-title="影视频道",华数动作影院
 http://114.254.95.167:4022/rtp/239.3.1.92:4120
 #EXTINF:-1 tvg-id="华数动作影院" tvg-name="华数动作影院" tvg-logo="https://11.112114.xyz/logo/华数动作影院.png" group-title="影视频道",华数动作影院
@@ -366,7 +366,7 @@ http://111.196.133.116:20000/rtp/239.3.1.93:4120
 #EXTINF:-1 tvg-id="华数家庭影院" tvg-name="华数家庭影院" tvg-logo="https://11.112114.xyz/logo/华数家庭影院.png" group-title="影视频道",华数家庭影院
 http://1.203.174.137:8180/rtp/225.1.8.253:4120
 #EXTINF:-1 tvg-id="华数家庭影院" tvg-name="华数家庭影院" tvg-logo="https://11.112114.xyz/logo/华数家庭影院.png" group-title="影视频道",华数家庭影院
-http://124.64.223.62:8686/rtp/239.3.1.93:4120
+http://114.254.95.167:4022/rtp/239.3.1.93:4120
 #EXTINF:-1 tvg-id="华数家庭影院" tvg-name="华数家庭影院" tvg-logo="https://11.112114.xyz/logo/华数家庭影院.png" group-title="影视频道",华数家庭影院
 http://111.196.133.116:20000/rtp/239.3.1.93:4120
 #EXTINF:-1 tvg-id="华数家庭影院" tvg-name="华数家庭影院" tvg-logo="https://11.112114.xyz/logo/华数家庭影院.png" group-title="影视频道",华数家庭影院
@@ -376,7 +376,7 @@ http://1.203.174.137:8180/rtp/225.1.8.254:4120
 #EXTINF:-1 tvg-id="华数星影" tvg-name="华数星影" tvg-logo="https://11.112114.xyz/logo/华数星影.png" group-title="影视频道",华数星影
 http://114.254.95.167:4022/rtp/239.3.1.94:4120
 #EXTINF:-1 tvg-id="华数星影" tvg-name="华数星影" tvg-logo="https://11.112114.xyz/logo/华数星影.png" group-title="影视频道",华数星影
-http://124.64.223.62:8686/rtp/239.3.1.94:4120
+http://114.254.95.167:4022/rtp/239.3.1.94:4120
 #EXTINF:-1 tvg-id="华数星影" tvg-name="华数星影" tvg-logo="https://11.112114.xyz/logo/华数星影.png" group-title="影视频道",华数星影
 http://111.196.133.116:20000/rtp/239.3.1.94:4120
 #EXTINF:-1 tvg-id="华数星影" tvg-name="华数星影" tvg-logo="https://11.112114.xyz/logo/华数星影.png" group-title="影视频道",华数星影
@@ -424,7 +424,7 @@ http://114.254.95.167:4022/rtp/239.3.1.67:4120
 #EXTINF:-1 tvg-id="华数城市剧场" tvg-name="华数城市剧场" tvg-logo="https://11.112114.xyz/logo/华数城市剧场.png" group-title="影视频道",华数城市剧场
 http://114.254.95.167:4022/rtp/239.3.1.67:4120
 #EXTINF:-1 tvg-id="华数城市剧场" tvg-name="华数城市剧场" tvg-logo="https://11.112114.xyz/logo/华数城市剧场.png" group-title="影视频道",华数城市剧场
-http://1.203.174.137:8180/rtp/225.1.8.227:4120
+http://114.254.95.167:4022/rtp/239.3.1.67:4120
 #EXTINF:-1 tvg-id="华数城市剧场" tvg-name="华数城市剧场" tvg-logo="https://11.112114.xyz/logo/华数城市剧场.png" group-title="影视频道",华数城市剧场
 http://114.254.95.167:4022/rtp/239.3.1.67:4120
 #EXTINF:-1 tvg-id="华数城市剧场" tvg-name="华数城市剧场" tvg-logo="https://11.112114.xyz/logo/华数城市剧场.png" group-title="影视频道",华数城市剧场
@@ -432,13 +432,13 @@ http://123.112.181.227:4022/rtp/239.3.1.67:4120
 #EXTINF:-1 tvg-id="华数城市剧场" tvg-name="华数城市剧场" tvg-logo="https://11.112114.xyz/logo/华数城市剧场.png" group-title="影视频道",华数城市剧场
 http://111.196.133.116:20000/rtp/239.3.1.67:4120
 #EXTINF:-1 tvg-id="华数城市剧场" tvg-name="华数城市剧场" tvg-logo="https://11.112114.xyz/logo/华数城市剧场.png" group-title="影视频道",华数城市剧场
-http://124.64.223.62:8686/rtp/239.3.1.67:4120
+http://114.254.95.167:4022/rtp/239.3.1.67:4120
 #EXTINF:-1 tvg-id="华数军旅剧场" tvg-name="华数军旅剧场" tvg-logo="https://11.112114.xyz/logo/华数军旅剧场.png" group-title="影视频道",华数军旅剧场
 http://114.254.95.167:4022/rtp/239.3.1.68:4120
 #EXTINF:-1 tvg-id="华数军旅剧场" tvg-name="华数军旅剧场" tvg-logo="https://11.112114.xyz/logo/华数军旅剧场.png" group-title="影视频道",华数军旅剧场
 http://114.254.95.167:4022/rtp/239.3.1.68:4120
 #EXTINF:-1 tvg-id="华数军旅剧场" tvg-name="华数军旅剧场" tvg-logo="https://11.112114.xyz/logo/华数军旅剧场.png" group-title="影视频道",华数军旅剧场
-http://1.203.174.137:8180/rtp/225.1.8.228:4120
+http://114.254.95.167:4022/rtp/239.3.1.68:4120
 #EXTINF:-1 tvg-id="华数军旅剧场" tvg-name="华数军旅剧场" tvg-logo="https://11.112114.xyz/logo/华数军旅剧场.png" group-title="影视频道",华数军旅剧场
 http://111.196.133.116:20000/rtp/239.3.1.68:4120
 #EXTINF:-1 tvg-id="华数军旅剧场" tvg-name="华数军旅剧场" tvg-logo="https://11.112114.xyz/logo/华数军旅剧场.png" group-title="影视频道",华数军旅剧场
