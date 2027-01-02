@@ -1,6 +1,6 @@
 {
-  "updated": "2027-01-02 02:00:22",
-  "updated_iso": "2027-01-02T02:00:22+08:00",
+  "updated": "2027-01-02 10:27:44",
+  "updated_iso": "2027-01-02T10:27:44+08:00",
   "sources": [
     {
       "url": "https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u",
@@ -30,17 +30,17 @@
     {
       "url": "https://ghproxy.net/raw.githubusercontent.com/Supprise0901/TVBox_live/main/live.txt",
       "ok": true,
-      "entries": 102
+      "entries": 106
     },
     {
       "url": "https://ghproxy.net/raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.txt",
       "ok": true,
-      "entries": 2
+      "entries": 3
     },
     {
       "url": "https://gh-proxy.com/raw.githubusercontent.com/fleung49/star/refs/heads/main/mit",
       "ok": true,
-      "entries": 198
+      "entries": 208
     },
     {
       "url": "https://live.zbds.top/tv/iptv4.m3u",
@@ -48,21 +48,24 @@
       "entries": 0
     }
   ],
-  "fetched_raw": 20062,
+  "fetched_raw": 20118,
   "probe_enabled": true,
   "mode": "baseline",
   "baseline": "playlist/all.m3u",
   "unmatched": [],
   "stale_channels": [
-    "凤凰美洲",
+    "华数古装剧场",
+    "华数古装剧场",
     "电影_古装片",
     "香港卫视",
     "香港卫视",
     "香港卫视",
     "香港卫视",
-    "香港卫视",
+    "黑龙江卫视",
+    "黑龙江卫视",
     "黑龙江卫视",
     "东南卫视",
+    "河南卫视",
     "河南卫视",
     "深圳卫视"
   ],
